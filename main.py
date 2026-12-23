@@ -22,3 +22,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Revision note: capitalised, the text read like a notification.
+# Lowercase with full stops makes it a 3 PM text from someone
+# who has been left on read since eleven, and the decaf bargain
+# gives the mug something to trade instead of only begging.
